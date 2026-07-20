@@ -3,92 +3,101 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>benedict23 skills</title>
+  <meta name="description" content="Field notes and reusable agent skills built from real work by benedict23.">
+  <title>benedict23 skills — Editorial field notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/site.css">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%277%27%20fill%3D%27%23006BB6%27/%3E%3Ctext%20x%3D%2716%27%20y%3D%2724%27%20font-family%3D%27Georgia%2C%22Times%20New%20Roman%22%2Cserif%27%20font-size%3D%2723%27%20font-weight%3D%27700%27%20fill%3D%27%23FFFDFB%27%20text-anchor%3D%27middle%27%3EB%3C/text%3E%3C/svg%3E">
 </head>
-<body>
-  <main class="page">
-    <section class="hero">
-      <div class="lang-switch"><a class="button" href="./zh/index.html">Chinese</a></div>
-      <div class="hero-grid">
-        <div class="hero-stack">
-          <div class="eyebrow">Reusable Skills · NBA Publishing Lab</div>
-          <h1>benedict23 skills</h1>
-          <p>A public home for reusable agent skills — usable in both Codex and Claude Code — and the finished artifacts they produce. Current focus: official-data NBA Finals radar analysis, bilingual article publishing, and social-ready basketball visuals.</p>
-          <div class="nav">
-            <a href="./articles/2026-nba-finals/index.html">Enter NBA series articles</a>
-            <a href="https://github.com/GioDio1002/benedict23-skills">GitHub repo</a>
-            <a href="https://github.com/GioDio1002/benedict23-skills/tree/main/src/skills/nba-finals-radar-publishing">NBA skill</a>
-          </div>
-        </div>
-        <aside class="scoreboard" aria-label="Site highlights">
-          <div class="score-row"><strong>22</strong><span>Finals players</span></div>
-          <div class="score-row"><strong>2</strong><span>Team performance analyses</span></div>
-          <div class="score-row"><strong>1</strong><span>Reusable NBA skill</span></div>
-        </aside>
-      </div>
-    </section>
+<body class="homepage-body">
+  <main class="editorial-home">
+    <header class="editorial-masthead">
+      <a class="editorial-brand" href="./index.html" aria-label="benedict23 skills home">benedict23 skills</a>
+      <nav class="editorial-utility" aria-label="Site utility">
+        <a href="./zh/index.html" lang="zh-CN">中文</a>
+      </nav>
+    </header>
 
-    <section class="section">
-      <div class="section-header">
-        <div>
-          <div class="eyebrow">Pipeline</div>
-          <h2>From official data to publishable pages</h2>
-        </div>
-        <p class="section-copy">The NBA skill turns box score and advanced metrics into a repeatable publishing workflow: fetch, normalize, analyze, render, translate, paginate, and prepare social card outputs.</p>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <span class="pill">Source</span>
-          <h3>Official-data first</h3>
-          <p>Uses NBA API endpoints for Finals and playoff baselines, then keeps derived metrics such as Team Score Share explicit and auditable.</p>
-        </article>
-        <article class="card">
-          <span class="pill">Analysis</span>
-          <h3>Role-aware radars</h3>
-          <p>Compares each player against team Finals average and his full playoff average, so the page can surface Finals rises and drop-offs.</p>
-        </article>
-        <article class="card">
-          <span class="pill">Publishing</span>
-          <h3>Bilingual static articles</h3>
-          <p>Repacks dense local radar exports into GitHub Pages articles with language switching, cleaner layout, and links back to the generating skill.</p>
-        </article>
-      </div>
-    </section>
+    <div class="editorial-columns">
+      <div class="editorial-main-column">
+        <section class="editorial-hero" aria-labelledby="home-title">
+          <p class="editorial-kicker">Editorial field notes</p>
+          <h1 id="home-title">Work, distilled into<br>reusable skills.</h1>
+          <p class="editorial-deck">I build and refine AI agent skills that do real work—then publish what works, what doesn’t, and the exact steps to reuse it.</p>
+          <div class="editorial-actions" aria-label="Primary actions">
+            <a class="editorial-button editorial-button-primary" href="#skill-index">Explore skills</a>
+            <a class="editorial-button editorial-button-secondary" href="#field-notes">Read field notes</a>
+          </div>
+        </section>
 
-    <section class="section">
-      <div class="feature-grid">
-        <article class="feature-panel">
-          <div class="eyebrow">Featured</div>
-          <h3>2026 NBA Finals performance analysis</h3>
-          <p>Knicks and Spurs player radars are published as paired reading experiences. Each article keeps the analytical tables, player-by-player notes, and playoff comparison baseline intact.</p>
-          <div class="stat-grid">
-            <div class="stat-tile"><strong>10</strong><span>Radar metrics</span></div>
-            <div class="stat-tile"><strong>3</strong><span>Pages per team</span></div>
-            <div class="stat-tile"><strong>EN/ZH</strong><span>Language modes</span></div>
-          </div>
-          <div class="nav">
-            <a href="./articles/2026-nba-finals/index.html">Enter NBA series articles</a>
-          </div>
-        </article>
-        <aside class="sidebar-panel">
-          <div class="eyebrow">Skill link</div>
-          <h3>nba-finals-radar-publishing</h3>
-          <p>The article footer links directly to the skill directory, so readers can trace the method behind the published pages.</p>
-          <div class="kicker-list">
-            <div class="kicker">
-              <strong>Use case</strong>
-              <span>NBA playoff series analysis, coach notes, radar pages, and Xiaohongshu-ready cards.</span>
+        <section class="field-note-index" id="field-notes" aria-labelledby="field-notes-title">
+          <div class="editorial-section-label" id="field-notes-title">Latest field notes</div>
+
+          <article class="field-note-row">
+            <div class="field-note-meta">
+              <time datetime="2026-06-17">2026-06-17</time>
+              <span class="field-note-type">field note</span>
             </div>
-            <div class="kicker">
-              <strong>Output</strong>
-              <span>Static HTML articles that remain readable without JavaScript.</span>
+            <div class="field-note-content">
+              <h2><a href="./articles/2026-06-17-runtime-portability/index.html">Making practical skills portable across agent runtimes</a></h2>
+              <p>How four skills became clearer to invoke, easier to verify, and safer to move between Codex and Claude Code.</p>
+              <ul class="field-note-tags" aria-label="Topics">
+                <li>portability</li>
+                <li>instructions</li>
+                <li>validation</li>
+              </ul>
             </div>
-          </div>
-        </aside>
+          </article>
+
+          <article class="field-note-row">
+            <div class="field-note-meta">
+              <time datetime="2026-06-05">2026-06-05</time>
+              <span class="field-note-type">case study</span>
+            </div>
+            <div class="field-note-content">
+              <h2><a href="./articles/2026-06-05-briefing-skills/index.html">Turning Git history into useful daily and weekly briefs</a></h2>
+              <p>A Git-first reporting workflow with explicit evidence, bilingual output, and practical filtering rules.</p>
+              <ul class="field-note-tags" aria-label="Topics">
+                <li>briefing</li>
+                <li>git history</li>
+                <li>reporting</li>
+              </ul>
+            </div>
+          </article>
+
+          <a class="editorial-text-link" href="https://github.com/GioDio1002/benedict23-skills">Explore the source repository</a>
+        </section>
       </div>
-    </section>
+
+      <aside class="editorial-sidebar" aria-label="Milk Loong and skill index">
+        <section class="loong-note" aria-labelledby="loong-title">
+          <div class="editorial-section-label" id="loong-title">Milk Loong says</div>
+          <div class="loong-portrait">
+            <img src="./assets/milk-loong-pensive.png" alt="Milk Loong pauses thoughtfully with one hand on their chin" width="1111" height="1416">
+          </div>
+          <blockquote>“Good skills turn busywork into momentum. Build once, reuse often, share always.”</blockquote>
+        </section>
+
+        <section class="skill-index" id="skill-index" aria-labelledby="skill-index-title">
+          <div class="editorial-section-label" id="skill-index-title">Skill index</div>
+          <ul class="skill-groups">
+            <li><span>Research &amp; synthesis</span><strong>3</strong></li>
+            <li><span>Writing &amp; reporting</span><strong>3</strong></li>
+            <li><span>Engineering &amp; quality</span><strong>5</strong></li>
+            <li><span>Publishing</span><strong>1</strong></li>
+          </ul>
+          <p class="skill-total">12 reusable skills in the current manifest.</p>
+          <a class="editorial-text-link" href="https://github.com/GioDio1002/benedict23-skills/tree/main/src/skills">Explore all skills</a>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="editorial-footer">
+      <p>Field notes from a practice of building, testing, and sharing reusable agent workflows.</p>
+      <a href="./articles/2026-nba-finals/index.html">NBA Finals publishing archive</a>
+    </footer>
   </main>
 </body>
 </html>

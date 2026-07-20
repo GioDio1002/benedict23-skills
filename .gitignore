@@ -1,2 +1,5 @@
 assets/
+!docs/assets/
+!docs/assets/milk-loong-pensive.png
+docs/assets/milk-loong-source.png
 AGENTS.md
