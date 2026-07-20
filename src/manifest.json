@@ -58,6 +58,11 @@
       "entrypoint": "src/skills/prd-writer/SKILL.md"
     },
     {
+      "name": "ship-mr",
+      "path": "src/skills/ship-mr",
+      "entrypoint": "src/skills/ship-mr/SKILL.md"
+    },
+    {
       "name": "standards-security",
       "path": "src/skills/standards-security",
       "entrypoint": "src/skills/standards-security/SKILL.md"

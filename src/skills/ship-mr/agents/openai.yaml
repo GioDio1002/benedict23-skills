@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ship MR"
+  short_description: "Ship changes through a green GitLab merge request"
+  default_prompt: "Use $ship-mr to ship this change as a GitLab merge request against the requested target branch."

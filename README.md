@@ -27,7 +27,7 @@ In short:
 
 ### Scope
 
-This repo currently tracks eleven local-first skills:
+This repo currently tracks thirteen local-first skills:
 
 - `agents-init-helper`
 - `daily-brief`
@@ -38,6 +38,7 @@ This repo currently tracks eleven local-first skills:
 - `multi-agent-api-dev`
 - `nba-finals-radar-publishing`
 - `prd-writer`
+- `ship-mr`
 - `weekly-highlights`
 - `standards-security`
 - `test-validation`
@@ -112,6 +113,7 @@ Current prompt-framework references include:
 | `multi-agent-api-dev` | Orchestrate requirement analysis, code generation, validation, and security review |
 | `nba-finals-radar-publishing` | Publish official-data NBA series radar analysis (14-axis: 6 offense + 1 impact + 7 defense incl. matchup-level), bilingual swipe deck, head-to-head comparison, and social-ready layouts |
 | `prd-writer` | Standardize PRDs and product specs |
+| `ship-mr` | Ship changes through a green GitLab merge request against a selected target branch |
 | `standards-security` | Review backend reliability, logging, and security hygiene |
 | `test-validation` | Generate backend test coverage and request examples |
 | `weekly-highlights` | Build compact weekly highlight summaries from recent repo activity |
@@ -187,7 +189,7 @@ Key pieces:
 
 ### 当前收录
 
-目前仓库收录以下 11 个本地优先维护的 skills：
+目前仓库收录以下 13 个本地优先维护的 skills：
 
 - `agents-init-helper`
 - `daily-brief`
@@ -198,6 +200,7 @@ Key pieces:
 - `multi-agent-api-dev`
 - `nba-finals-radar-publishing`
 - `prd-writer`
+- `ship-mr`
 - `weekly-highlights`
 - `standards-security`
 - `test-validation`
@@ -269,6 +272,7 @@ Key pieces:
 | `multi-agent-api-dev` | 编排需求分析、代码生成、测试验证和安全审查 |
 | `nba-finals-radar-publishing` | 用官方数据生成 NBA 系列赛 14 维雷达分析（进攻 6 + 整体 1 + 防守 7，含对位级防守），输出双语滑动卡片、球员对比页与社媒成品 |
 | `prd-writer` | 规范化 PRD 和产品需求文档 |
+| `ship-mr` | 将变更发布为面向指定目标分支且流水线通过的 GitLab MR |
 | `standards-security` | 审查后端可靠性、日志和安全卫生 |
 | `test-validation` | 生成后端测试覆盖和请求示例 |
 | `weekly-highlights` | 生成紧凑的周度高亮与进展摘要 |
