@@ -39,6 +39,8 @@ This repo currently tracks thirteen local-first skills:
 - `nba-finals-radar-publishing`
 - `prd-writer`
 - `ship-mr`
+- [`role-usage-review`](src/skills/role-usage-review/README.md)
+- [`role-ability-evaluation`](src/skills/role-usage-review/README.md)
 - `weekly-highlights`
 - `standards-security`
 - `test-validation`
@@ -116,6 +118,8 @@ Current prompt-framework references include:
 | `ship-mr` | Ship changes through a green GitLab merge request against a selected target branch |
 | `standards-security` | Review backend reliability, logging, and security hygiene |
 | `test-validation` | Generate backend test coverage and request examples |
+| `role-usage-review` | Review personal AI usage and cost |
+| `role-ability-evaluation` | Assess personal work against a role and level |
 | `weekly-highlights` | Build compact weekly highlight summaries from recent repo activity |
 
 ### Maintenance Workflow
@@ -201,6 +205,8 @@ Key pieces:
 - `nba-finals-radar-publishing`
 - `prd-writer`
 - `ship-mr`
+- [`role-usage-review`](src/skills/role-usage-review/README.md)
+- [`role-ability-evaluation`](src/skills/role-usage-review/README.md)
 - `weekly-highlights`
 - `standards-security`
 - `test-validation`
@@ -275,6 +281,8 @@ Key pieces:
 | `ship-mr` | 将变更发布为面向指定目标分支且流水线通过的 GitLab MR |
 | `standards-security` | 审查后端可靠性、日志和安全卫生 |
 | `test-validation` | 生成后端测试覆盖和请求示例 |
+| `role-usage-review` | 分析个人 AI 用量与成本 |
+| `role-ability-evaluation` | 按岗位与级别评估个人工作样本 |
 | `weekly-highlights` | 生成紧凑的周度高亮与进展摘要 |
 
 ### 维护方式

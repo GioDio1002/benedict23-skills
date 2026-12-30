@@ -1,0 +1,4 @@
+interface:
+  display_name: "Role Usage Review"
+  short_description: "Review personal AI usage and cost"
+  default_prompt: "Use $role-usage-review on my approved, sanitized inputs only."

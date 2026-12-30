@@ -21,7 +21,7 @@ This is not an application runtime repository. Most changes here should improve 
 
 - `src/skills/<skill-name>/SKILL.md` is the canonical source for each skill.
 - `src/skills/<skill-name>/agents/openai.yaml` should stay aligned with the actual skill behavior.
-- Current skills: `agents-init-helper`, `daily-brief`, `deep-search-orchestrator`, `deep-search-pipeline`, `deep-search-scoring`, `explain-fastapi-endpoint`, `multi-agent-api-dev`, `nba-finals-radar-publishing`, `prd-writer`, `ship-mr`, `standards-security`, `test-validation`, and `weekly-highlights`.
+- Current skills: `role-ability-evaluation`, `role-usage-review`, `agents-init-helper`, `daily-brief`, `deep-search-orchestrator`, `deep-search-pipeline`, `deep-search-scoring`, `explain-fastapi-endpoint`, `multi-agent-api-dev`, `nba-finals-radar-publishing`, `prd-writer`, `ship-mr`, `standards-security`, `test-validation`, and `weekly-highlights`.
 - When adding a new skill, update `src/manifest.json`, `README.md`, and the skills inventory in this file.
 - Avoid absolute machine-specific paths inside skill content unless the skill explicitly documents a local-only workflow.
 - Prefer repository-relative references where possible.
@@ -112,3 +112,10 @@ For research-backed docs, also verify:
 
 - the source is primary or official where possible
 - current local config is not confused with latest upstream guidance
+
+## Personal role reviews
+
+Keep both role skills installable side by side. Test changes with
+`python -m pytest -q scripts/test_role_skills.py` using synthetic data only.
+Keep logs, report outputs and identifiers out of commits. Preserve exclusive
+private writes, aggregate defaults and offline rendering.

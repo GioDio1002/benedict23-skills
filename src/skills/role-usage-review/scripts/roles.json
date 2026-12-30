@@ -1,0 +1,50 @@
+{
+ "_about": "Weights are the author's judgement, not a published standard. Final weight = discipline weight x level factor, scaled to 100. Keep them unchanged between runs so results can be compared.",
+ "_checked": "2026-12-24",
+ "areas": {
+  "delivery": "Delivery", "craft": "Craft quality", "thinking": "Problem and system thinking", "planning": "Planning and writing",
+  "people": "Review and mentoring", "scope": "Scope and influence", "safety": "Safety and risk", "ai_practice": "AI practice and checks",
+  "cost": "Cost and model choice", "agents": "Working with agents", "steering": "Asking and steering"
+ },
+ "disciplines": {
+  "full-stack": {"title": "Full-stack engineer", "engineer": true, "weights": {"delivery": 15, "craft": 20, "thinking": 10, "planning": 5, "people": 5, "scope": 5, "safety": 12, "ai_practice": 3, "cost": 5, "agents": 10, "steering": 10},
+   "craft": "Rewrite rate, change size, tests, working across interface, API and data without breaking either side", "delivery": "Changes that reached the main branch and stayed there"},
+  "software": {"title": "Software engineer (frontend, backend, mobile)", "engineer": true, "weights": {"delivery": 15, "craft": 20, "thinking": 10, "planning": 5, "people": 5, "scope": 5, "safety": 12, "ai_practice": 3, "cost": 5, "agents": 10, "steering": 10},
+   "craft": "Rewrite rate, change size, tests, performance, accessibility for interfaces", "delivery": "Changes that reached the main branch and stayed there"},
+  "ai-engineer": {"title": "AI engineer", "engineer": true, "weights": {"delivery": 12, "craft": 17, "thinking": 10, "planning": 5, "people": 5, "scope": 5, "safety": 10, "ai_practice": 13, "cost": 6, "agents": 9, "steering": 8},
+   "craft": "Rewrite rate, change size, tests, handling of model errors, timeouts and bad output", "delivery": "AI features that reached users and stayed on"},
+  "data": {"title": "Data scientist, analyst or data engineer", "engineer": true, "weights": {"delivery": 10, "craft": 20, "thinking": 15, "planning": 5, "people": 5, "scope": 5, "safety": 12, "ai_practice": 8, "cost": 5, "agents": 7, "steering": 8},
+   "craft": "Reproducible analysis, data checks, tests on pipelines, clear limits on conclusions", "delivery": "Analyses, models or pipelines that others use"},
+  "platform": {"title": "Platform, DevOps or reliability engineer", "engineer": true, "weights": {"delivery": 10, "craft": 17, "thinking": 15, "planning": 5, "people": 5, "scope": 5, "safety": 20, "ai_practice": 3, "cost": 5, "agents": 7, "steering": 8},
+   "craft": "Repeatable infrastructure code, rollback, monitoring, small safe changes", "delivery": "Improvements to deploys, reliability or running cost"},
+  "qa": {"title": "Quality or test engineer", "engineer": true, "weights": {"delivery": 8, "craft": 22, "thinking": 15, "planning": 7, "people": 8, "scope": 5, "safety": 15, "ai_practice": 5, "cost": 3, "agents": 5, "steering": 7},
+   "craft": "Tests that find real faults, few flaky tests, coverage of risky paths", "delivery": "Test work that runs in CI and is used for release decisions"},
+  "designer": {"title": "Product or UX designer", "engineer": false, "weights": {"delivery": 8, "craft": 25, "thinking": 20, "planning": 8, "people": 10, "scope": 7, "safety": 5, "ai_practice": 3, "cost": 2, "agents": 5, "steering": 7},
+   "craft": "Usability, consistency with the design system, accessibility, states and edge cases", "delivery": "Designs or prototypes that were built, tested with users or shipped"},
+  "product-manager": {"title": "Product manager", "engineer": false, "weights": {"delivery": 5, "craft": 10, "thinking": 22, "planning": 18, "people": 15, "scope": 12, "safety": 5, "ai_practice": 5, "cost": 2, "agents": 2, "steering": 4},
+   "craft": "Clear requirements with evidence, success measures and limits", "delivery": "Outcomes shipped and checked against the goal"}
+ },
+ "levels": {
+  "junior": {"title": "Junior", "expect": "Finishes well-defined tasks with help and learns from review.", "factors": {"craft": 1.2, "thinking": 0.7, "planning": 0.6, "people": 0.5, "scope": 0.3}},
+  "mid": {"title": "Mid-level", "expect": "Owns normal features from start to finish with little help.", "factors": {"scope": 0.6}},
+  "senior": {"title": "Senior", "expect": "Solves hard problems inside the team, raises quality, reviews well and mentors less experienced people.", "factors": {"thinking": 1.2, "planning": 1.2, "people": 1.3}},
+  "staff": {"title": "Staff", "expect": "Takes the team's hardest problems, sets standards and has effect beyond the team.", "factors": {"delivery": 0.7, "craft": 0.9, "thinking": 1.7, "planning": 1.5, "people": 1.7, "scope": 2.5}},
+  "principal": {"title": "Principal", "expect": "Handles the most complex, unclear problems across several teams, plans months ahead and grows other experts.", "factors": {"delivery": 0.4, "craft": 0.7, "thinking": 2, "planning": 1.8, "people": 2, "scope": 4, "agents": 0.7, "steering": 0.7, "cost": 0.7}},
+  "lead": {"title": "Lead", "expect": "Sets direction for a team's work, keeps it moving, reviews risky work and stays hands-on.", "factors": {"delivery": 0.7, "thinking": 1.4, "planning": 2.2, "people": 2.5, "scope": 1.8}},
+  "manager": {"title": "Manager", "expect": "Gets results through others: hiring, feedback, planning and removing blockers.", "factors": {"delivery": 0.3, "craft": 0.4, "thinking": 1.2, "planning": 2.5, "people": 4, "scope": 3, "agents": 0.5, "steering": 0.6}}
+ },
+ "usage": {
+  "areas": {"cost": "Cost for value", "model": "Model choice", "effort": "Effort choice", "sessions": "Sessions and context", "steering": "Asking and steering", "reuse": "Reuse and automation", "safety": "Safety and privacy"},
+  "weights": {"cost": 15, "model": 15, "effort": 10, "sessions": 20, "steering": 15, "reuse": 10, "safety": 15}
+ },
+ "context": [
+  {"for": ["engineer"], "text": "Engineers who use AI agents regularly: 49.7% (staff and above 63.5%, managers 46.1%, directors 51.9%)", "note": "Self-reported by 906 newsletter readers, Jan-Feb 2026; \"regularly\" is not defined", "source": "https://newsletter.pragmaticengineer.com/p/ai-tooling-2026"},
+  {"for": ["engineer"], "text": "77% of developers who use AI tools at work use one daily; 31% of daily users spend 4 or more hours a day", "note": "Self-reported, 14,478 and 10,926 answers, Jun-Aug 2026. No split by job role found", "source": "https://survey.stackoverflow.co/2026/ai/data"},
+  {"for": ["engineer"], "text": "48% trust AI output when they can easily verify it; 7% also trust it for important decisions", "note": "Self-reported, 14,304 answers, 2026", "source": "https://survey.stackoverflow.co/2026/ai/data/ai-trust"},
+  {"for": ["designer"], "text": "91% of designers use AI weekly and 75% daily; an average of 7 AI tools", "note": "Self-reported by about 900 designers, 2026; published by two investors, sampling not described", "source": "https://designerfund.com/blog/ai-in-design-2026"},
+  {"for": ["designer"], "text": "Share whose output is at least half AI-generated: design engineers 81%, leads and principals 57%, managers 47%, individual designers 35%", "note": "Self-reported, 1,478 answers, Mar-Apr 2026. More is not better", "source": "https://survey.uxtools.co/"},
+  {"for": ["designer"], "text": "25% review AI output before shipping it, 34% use it for first drafts, 1% trust it fully", "note": "Self-reported, 1,477 answers, Mar-Apr 2026", "source": "https://survey.uxtools.co/"},
+  {"for": ["lead", "manager"], "text": "Doing more hands-on work than a year ago: tech leads 41%, engineering managers 35%", "note": "600 engineering leaders, 2026. A change, not an amount of time", "source": "https://leaddev.com/management/engineering-managers-are-back-in-the-codebase"},
+  {"for": ["all"], "text": "Verified success in Claude Code sessions: software jobs about 30%, other jobs about 26%", "note": "About 400,000 sessions, Oct 2025-Apr 2026; rated by a classifier. Do not estimate your own rate", "source": "https://www.anthropic.com/research/claude-code-expertise"}
+ ]
+}

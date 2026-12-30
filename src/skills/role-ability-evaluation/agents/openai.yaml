@@ -1,0 +1,4 @@
+interface:
+  display_name: "Role Ability Evaluation"
+  short_description: "Assess personal work against a role and level"
+  default_prompt: "Use $role-ability-evaluation on my approved, sanitized inputs only."

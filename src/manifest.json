@@ -8,6 +8,16 @@
   ],
   "skills": [
     {
+      "name": "role-ability-evaluation",
+      "path": "src/skills/role-ability-evaluation",
+      "entrypoint": "src/skills/role-ability-evaluation/SKILL.md"
+    },
+    {
+      "name": "role-usage-review",
+      "path": "src/skills/role-usage-review",
+      "entrypoint": "src/skills/role-usage-review/SKILL.md"
+    },
+    {
       "name": "agents-init-helper",
       "path": "src/skills/agents-init-helper",
       "entrypoint": "src/skills/agents-init-helper/SKILL.md"
